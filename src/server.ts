@@ -14,6 +14,7 @@ app.use("/people", peopleRouter);
 
 // Health check
 app.get("/", (_req, res) => {
+  console.log('Demo');
   res.send("Express + TypeScript API is running!");
 });
 
