@@ -1,0 +1,16 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "name": "Jojo",
+      "age": 23,
+      "city": "Delhi"
+    },
+    {
+      "id": 2,
+      "name": "Popat Lal",
+      "age": 25,
+      "city": "Sonipat"
+    }
+  ]
+}
